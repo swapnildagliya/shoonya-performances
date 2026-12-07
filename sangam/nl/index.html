@@ -78,7 +78,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Khand:wght@600;700&family=Playfair+Display:ital,wght@0,400;1,400;1,600&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="../sangam.css?v=20261009d"/>
+<link rel="stylesheet" href="../sangam.css?v=20261207a"/>
 <script src="https://links.shoonyadance.com/sdc-nav-sub.js" defer></script>
 </head>
 <body>
@@ -102,6 +102,7 @@
       <div class="actions">
         <p class="note">ABC viert tien jaar. SANGAM keert terug naar Shoonya op 13 maart 2027.</p>
         <span class="btn primary soldout" aria-disabled="true">Tickets vanaf vrijdag 11 december, 10:00</span>
+        <a class="btn" href="#trailer">Bekijk de trailer</a>
         <a class="btn" href="#details">Meer info</a>
       </div>
     </div>
@@ -118,6 +119,17 @@
     <p>Stel je een dorp voor dat nog nooit water heeft gezien. Geen rivier, geen regen. Nooit.</p>
     <p>En dan komt er een kind. Een kind dat van niemand is.</p>
     <p>Het dorp moet kiezen: hem houden, of hem weggeven. Een koningin die die keuze moet maken. Een wind die elke onbeantwoorde smeekbede draagt. En ergens daarbuiten, een moeder die een rivier is.</p>
+  </section>
+
+  <section class="trailer" id="trailer" aria-labelledby="trailer-h">
+    <h2 id="trailer-h">Trailer</h2>
+    <div class="yt" data-id="FagAiXBgyds">
+      <button type="button" class="yt-play" aria-label="Speel de trailer van SANGAM af">
+        <img src="../assets/show/trailer-poster.jpg" width="1280" height="720" alt="" loading="lazy" decoding="async"/>
+        <span class="yt-icon" aria-hidden="true"></span>
+      </button>
+    </div>
+    <a class="yt-link" href="https://youtu.be/FagAiXBgyds" target="_blank" rel="noopener">Bekijk op YouTube &rarr;</a>
   </section>
 
   <section class="section" id="details">
@@ -155,6 +167,26 @@
 <p><span class="l">Dus dansten we samen</span><span class="l">voor de koningin.</span><span class="l">We stampten tot de aarde antwoordde,</span><span class="l">we zongen, ontstaken de oude vuren,</span><span class="l">gaven haar elk ritme dat we hadden,</span><span class="l">tot de vuist zich opende.</span></p>
 <p class="closing"><strong class="confluence">Sangam, waar zielen samenkomen.</strong><span class="l">Zij gaf je de hare,</span><span class="l">en jullie werden één.</span><span class="l">Toen zij verdwenen was,</span><span class="l">droeg jij haar mee.</span><span class="l">Toen kwam eindelijk de regen,</span><span class="l">en het hele dorp danste.</span></p></div>
     </div>
+  </section>
+
+    <section class="section stage" id="photos">
+    <h2>Op de scène</h2>
+    <p class="intro">Van de première in Shoonya, 7 november 2026.</p>
+    <div class="mosaic">
+      <img src="../assets/show/sangam-01.jpg" width="1600" height="1067" alt="Een gekroonde vrouw in een kostuum met juwelen, in warm rood licht, met vrouwen rondom haar." loading="lazy" decoding="async"/>
+      <img src="../assets/show/sangam-02.jpg" width="1600" height="1067" alt="Dansers zwaaien lange lichte doeken rond een vrouw in het roze, in blauw licht." loading="lazy" decoding="async"/>
+      <img src="../assets/show/sangam-03.jpg" width="1600" height="1067" alt="Een mannelijke danser met ontbloot bovenlijf, armen wijd open, in warm licht." loading="lazy" decoding="async"/>
+      <img src="../assets/show/sangam-04.jpg" width="1600" height="1067" alt="Vrouwen in felgestreepte rokken dansen lachend tegenover elkaar." loading="lazy" decoding="async"/>
+      <img src="../assets/show/sangam-05.jpg" width="1600" height="1067" alt="Een danseres draait een lichte sluier die een lichtspoor achterlaat in het donker." loading="lazy" decoding="async"/>
+      <img src="../assets/show/sangam-06.jpg" width="1600" height="1067" alt="Een danseres in roze en wit heft rode sjaals boven haar hoofd." loading="lazy" decoding="async"/>
+      <img src="../assets/show/sangam-07.jpg" width="1600" height="1067" alt="Dansers dragen hoge potten op hun hoofd." loading="lazy" decoding="async"/>
+      <img src="../assets/show/sangam-08.jpg" width="1600" height="1067" alt="Dansers in blauwe en rode rokken kruisen lange stokken." loading="lazy" decoding="async"/>
+      <img src="../assets/show/sangam-09.jpg" width="1600" height="1067" alt="Een danser knielt alleen in een plas rood licht." loading="lazy" decoding="async"/>
+      <img src="../assets/show/sangam-10.jpg" width="1600" height="1067" alt="Dansers in het rood heffen kleine parasols." loading="lazy" decoding="async"/>
+      <img src="../assets/show/sangam-11.jpg" width="1600" height="1067" alt="Een mannelijke danser in het wit zwaait een lange blauwe doek." loading="lazy" decoding="async"/>
+      <img src="../assets/show/sangam-12.jpg" width="1600" height="1067" alt="Een danser in een geel kostuum met spiegeltjes heft beide armen tussen het ensemble." loading="lazy" decoding="async"/>
+    </div>
+    <p class="photo-credit">Foto&#39;s &copy; Stijn Dejonckheere</p>
   </section>
 
   <section class="section wide" id="company">
@@ -214,6 +246,9 @@
     </div>
   </section>
 </main>
+<script>
+document.querySelectorAll('.yt-play').forEach(function(b){b.addEventListener('click',function(){var w=b.parentNode,f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+w.dataset.id+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label');f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;w.replaceChild(f,b);});});
+</script>
 <footer>
   <a href="/">Shoonya Performances</a>
   <span class="foot-links">
