@@ -14,7 +14,7 @@
 <meta property="og:type" content="website"/>
 <meta property="og:title" content="SANGAM - Indian Dance Production"/>
 <meta property="og:description" content="A village without water, and a child who belongs to no one. An ABC a bollywood company production at Shoonya Dance Centre."/>
-<meta property="og:image" content="https://performances.shoonyadance.com/sangam/assets/og.jpg"/>
+<meta property="og:image" content="https://performances.shoonyadance.com/sangam/assets/og.jpg?v=20261209"/>
 <meta property="og:image:type" content="image/jpeg"/>
 <meta property="og:image:width" content="1200"/>
 <meta property="og:image:height" content="628"/>
@@ -25,7 +25,7 @@
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:title" content="SANGAM - Indian Dance Production"/>
 <meta name="twitter:description" content="A village without water, and a child who belongs to no one. Saturday 13 March at 19:30."/>
-<meta name="twitter:image" content="https://performances.shoonyadance.com/sangam/assets/og.jpg"/>
+<meta name="twitter:image" content="https://performances.shoonyadance.com/sangam/assets/og.jpg?v=20261209"/>
 <link rel="icon" href="/favicon.ico" sizes="any"/>
 <link rel="icon" type="image/png" href="/favicon.png"/>
 <link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
@@ -37,7 +37,7 @@
   "name": "SANGAM",
   "inLanguage": "en",
   "description": "SANGAM means a meeting point: the place where two souls meet and become one. Set in a village of women shaped by ritual, rhythm and inheritance, in a land that has never held water, it gives voice to a child who arrives belonging to no one, and to the community that must decide what to do with him. Danced in Indian folk, Bollywood and semi-classical forms.",
-  "image": "https://performances.shoonyadance.com/sangam/assets/og.jpg",
+  "image": "https://performances.shoonyadance.com/sangam/assets/og.jpg?v=20261209",
   "url": "https://performances.shoonyadance.com/sangam/",
   "startDate": "2027-03-13T19:30:00+01:00",
   "eventStatus": "https://schema.org/EventScheduled",
@@ -96,7 +96,7 @@
     <div class="hero-type">
       <h1>SANGAM</h1>
       <p class="when">Saturday 13 March 2027 · 19:30</p>
-      <span class="btn soldout" aria-disabled="true">Tickets from Friday 11 December, 10:00</span>
+      <span class="btn soldout" aria-disabled="true" data-opens="2026-12-11T10:00:00+01:00" data-href="https://tickets.shoonyadance.com/register/ticket?performance=e25a4d30-f652-4396-a2c8-579701e05b02&amp;lang=en" data-label="Buy tickets">Tickets from Friday 11 December, 10:00</span>
     </div>
   </section>
 
@@ -119,7 +119,7 @@
     <dl class="facts" aria-label="SANGAM practical details">
         <div class="fact"><dt>Date</dt><dd>Saturday 13 March 2027 at 19:30</dd></div>
         <div class="fact"><dt>Venue</dt><dd>Shoonya Theatre, Stapelplein 41, 9000 Gent</dd></div>
-        <div class="fact"><dt>Tickets</dt><dd>On sale from Friday 11 December 2026 at 10:00</dd></div>
+        <div class="fact"><dt>Tickets</dt><dd data-opens-text="On sale now">On sale from Friday 11 December 2026 at 10:00</dd></div>
         <div class="fact"><dt>Price</dt><dd>€20</dd></div>
         <div class="fact"><dt>Running time</dt><dd>70 minutes plus a 20-minute interval</dd></div>
         <div class="fact"><dt>Age</dt><dd>No children under 8</dd></div>
@@ -133,6 +133,13 @@
     </div>
   </section>
 </main>
+<script>
+/* Ticket sales open by themselves at data-opens (Brussels time). The ticket system refuses sales before that minute anyway. */
+(function(){var b=document.querySelector('[data-opens][data-href]');if(!b)return;var at=Date.parse(b.getAttribute('data-opens'));
+function open(){var a=document.createElement('a');a.className='btn';a.href=b.getAttribute('data-href');a.textContent=b.getAttribute('data-label');b.parentNode.replaceChild(a,b);
+var f=document.querySelector('[data-opens-text]');if(f){f.textContent='';var l=document.createElement('a');l.href=a.href;l.textContent=f.getAttribute('data-opens-text');f.appendChild(l);}}
+var wait=at-Date.now();if(!(wait>0))open();else if(wait<2147483647)setTimeout(open,wait);})();
+</script>
 <script>
 (function(){var v=document.querySelector('.hero-video');if(v&&window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause();v.preload='none';}})();
 </script>
