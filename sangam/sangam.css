@@ -63,3 +63,11 @@ footer a:hover{color:var(--text)}
   .info{grid-template-columns:1fr}
   .fact{grid-template-columns:1fr;gap:4px;padding:14px 0}
 }
+
+/* cast and credits (restored 11 Dec 2026) */
+.credits-sec{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,100px);padding:0 clamp(20px,4vw,56px) clamp(64px,9vw,130px)}
+.credits-sec h2{font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+.credits-sec .fact{grid-template-columns:170px 1fr}
+.credits-sec .note{margin-top:14px;font-size:15px;color:var(--muted)}
+.credits-sec .note.lead{margin:0 0 14px}
+@media(max-width:760px){.credits-sec{grid-template-columns:1fr}.credits-sec .fact{grid-template-columns:1fr}}
