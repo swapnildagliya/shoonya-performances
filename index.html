@@ -96,6 +96,12 @@ p{margin:0}
 .sec-head h1,.sec-head h2{font-family:var(--font-display);font-size:clamp(38px,5vw,64px);line-height:1.05;letter-spacing:-.01em}
 .sec-head p{margin-top:14px;max-width:60ch;color:var(--muted);font-size:19px}
 
+.show-mail{display:inline-flex;align-items:center;gap:12px;margin-top:20px;padding:13px 18px;background:var(--vibrant-purple);color:var(--void-black);font:600 16px/1.3 var(--font-ui);text-decoration:none;border-radius:6px}
+@media(max-width:360px){.site-nav a{font-size:13px;padding:0 3px}.show-mail{font-size:14px;padding:12px 12px;gap:8px}}
+.show-mail:hover{background:var(--bone)}
+.show-mail:focus-visible{outline:3px solid var(--bone);outline-offset:5px}
+.sec-head .signup-note{font:400 15px/1.5 var(--font-ui);margin-top:10px;max-width:46ch}
+.show-mail span{font-size:20px;line-height:1}
 .rows{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
 .rows>li{border-bottom:1px solid var(--rule)}
 .row{display:grid;grid-template-columns:240px minmax(0,1fr) minmax(300px,420px);gap:clamp(24px,4vw,56px);align-items:start;padding:clamp(28px,4vw,48px) 0;text-decoration:none;color:inherit}
@@ -177,6 +183,8 @@ p{margin:0}
       <div class="sec-head">
         <h1 id="prog-h">Performances</h1>
         <p>Stage productions, guest performances and special cultural evenings in Ghent.</p>
+        <a class="show-mail" href="https://www.shoonyadance.com/voorstellingen-nieuws?utm_source=performances&amp;utm_medium=website&amp;utm_campaign=show_news&amp;utm_content=programme">Email me show dates &amp; ticket links <span aria-hidden="true">→</span></a>
+        <p class="signup-note">Performance news only. Sign up on the next page, then confirm by email.</p>
       </div>
     </div>
   </section>
@@ -197,7 +205,7 @@ p{margin:0}
             <div class="poster-copy">
               <p class="poster-title"><span class="roman">Frankenstein</span><span class="ital">Glen Lambrecht Ballet</span></p>
               <p class="poster-line">A new dance production, freely inspired by Mary Shelley&rsquo;s novel</p>
-              <p class="poster-facts">29 &amp; 30 Jan 2027 · Shoonya Theatre · &euro;24<br>Sat 30 Jan 17:00 on sale<br>29 &amp; 30 Jan 20:00 sold out</p>
+              <p class="poster-facts">29 &amp; 30 Jan 2027 · &euro;24<br>Shoonya Dance Centre · Shoonya Theatre · Ghent<br>Sat 30 Jan 17:00 on sale<br>29 &amp; 30 Jan 20:00 sold out</p>
               <p class="poster-credit">Photo &copy; Koen De Clerck / Kodec Photography</p>
             </div>
           </a>
@@ -208,7 +216,7 @@ p{margin:0}
               <h3>Frankenstein</h3>
               <p class="with">Glen Lambrecht Ballet</p>
               <p class="desc">A new dance production, freely inspired by Mary Shelley&rsquo;s novel.</p>
-              <p class="facts"><span>17:00 &amp; 20:00</span><span>Shoonya Theatre</span></p>
+              <p class="facts"><span>17:00 &amp; 20:00</span><span>Shoonya Dance Centre · Shoonya Theatre · Ghent</span></p>
             </div>
             <figure class="shot art-tall"><img src="frankenstein/assets/poster.jpg" width="1080" height="1523" alt="Frankenstein poster, Glen Lambrecht Ballet: a dancer bathed in red light." loading="lazy" decoding="async"><figcaption>Photo &copy; Koen De Clerck / Kodec Photography</figcaption></figure>
           </a>
@@ -238,13 +246,13 @@ p{margin:0}
             <div class="poster-copy">
               <p class="poster-title"><span class="roman">SANGAM</span><span class="ital">ABC a bollywood company</span></p>
               <p class="poster-line">A village without water, and a child who belongs to no one.</p>
-              <p class="poster-facts">Saturday 13 March 2027 · 19:30<br>Shoonya Theatre, Ghent</p>
+              <p class="poster-facts">Saturday 13 March 2027 · 19:30<br>Shoonya Dance Centre · Shoonya Theatre · Ghent</p>
             </div>
           </a>
           <template class="past-row">
             <a class="row" href="sangam/">
               <div class="when"><span class="big">13 March</span><span class="sub">2027</span></div>
-              <div class="text"><h3>SANGAM</h3><p class="with">ABC a bollywood company</p><p class="desc">A village without water, and a child who belongs to no one.</p><p class="facts"><span>Saturday 19:30</span><span>Shoonya Theatre</span></p></div>
+              <div class="text"><h3>SANGAM</h3><p class="with">ABC a bollywood company</p><p class="desc">A village without water, and a child who belongs to no one.</p><p class="facts"><span>Saturday 19:30</span><span>Shoonya Dance Centre · Shoonya Theatre · Ghent</span></p></div>
               <figure class="shot art"><img src="sangam/assets/artwork.jpg" alt="Madhubani-style painting of a village, a river and a boy on the far bank" loading="lazy" decoding="async"></figure>
             </a>
           </template>
@@ -285,7 +293,7 @@ p{margin:0}
       <ul>
         <li><a href="https://instagram.com/shoonyadance">Instagram</a></li>
         <li><a href="https://facebook.com/shoonyadance">Facebook</a></li>
-        <li><a href="https://www.shoonyadance.com/newsletter">Newsletter</a></li>
+        <li><a href="https://www.shoonyadance.com/voorstellingen-nieuws?utm_source=performances&amp;utm_medium=website&amp;utm_campaign=show_news&amp;utm_content=footer">Performance newsletter</a></li>
         <li><a href="https://www.shoonyadance.com/contact">Contact</a></li>
       </ul>
     </nav>
